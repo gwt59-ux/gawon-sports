@@ -8,8 +8,9 @@ const firebaseConfig = {
     projectId: "gawon-sports",
     storageBucket: "gawon-sports.firebasestorage.app",
     messagingSenderId: "1070203079556",
-    appId: "1:1070203079556:web:73881fab7e51d62298abd1"
-  };
+    appId: "1:1070203079556:web:73881fab7e51d62298abd1",
+    databaseURL: "https://gawon-sports-default-rtdb.asia-southeast1.firebasedatabase.app"
+};
 
 firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
